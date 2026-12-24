@@ -1,0 +1,94 @@
+Two clients connected
+PING 10.73.0.1 (10.73.0.1) 1352(1380) bytes of data.
+1360 bytes from 10.73.0.1: icmp_seq=1 ttl=64 time=0.557 ms
+1360 bytes from 10.73.0.1: icmp_seq=2 ttl=64 time=0.485 ms
+1360 bytes from 10.73.0.1: icmp_seq=3 ttl=64 time=0.554 ms
+
+--- 10.73.0.1 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 207ms
+rtt min/avg/max/mdev = 0.485/0.532/0.557/0.033 ms
+PING fd73::1 (fd73::1) 1332 data bytes
+1340 bytes from fd73::1: icmp_seq=1 ttl=64 time=0.485 ms
+1340 bytes from fd73::1: icmp_seq=2 ttl=64 time=0.735 ms
+1340 bytes from fd73::1: icmp_seq=3 ttl=64 time=0.681 ms
+
+--- fd73::1 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 206ms
+rtt min/avg/max/mdev = 0.485/0.633/0.735/0.107 ms
+PING 198.51.100.2 (198.51.100.2) 56(84) bytes of data.
+64 bytes from 198.51.100.2: icmp_seq=1 ttl=63 time=0.511 ms
+64 bytes from 198.51.100.2: icmp_seq=2 ttl=63 time=0.633 ms
+64 bytes from 198.51.100.2: icmp_seq=3 ttl=63 time=0.796 ms
+
+--- 198.51.100.2 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 206ms
+rtt min/avg/max/mdev = 0.511/0.646/0.796/0.116 ms
+PING 198.51.100.2 (198.51.100.2) 56(84) bytes of data.
+64 bytes from 198.51.100.2: icmp_seq=1 ttl=63 time=0.541 ms
+64 bytes from 198.51.100.2: icmp_seq=2 ttl=63 time=0.573 ms
+64 bytes from 198.51.100.2: icmp_seq=3 ttl=63 time=0.470 ms
+
+--- 198.51.100.2 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 206ms
+rtt min/avg/max/mdev = 0.470/0.528/0.573/0.043 ms
+PING 10.73.0.2 (10.73.0.2) 56(84) bytes of data.
+64 bytes from 10.73.0.2: icmp_seq=1 ttl=64 time=0.321 ms
+64 bytes from 10.73.0.2: icmp_seq=2 ttl=64 time=0.551 ms
+64 bytes from 10.73.0.2: icmp_seq=3 ttl=64 time=0.759 ms
+
+--- 10.73.0.2 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 206ms
+rtt min/avg/max/mdev = 0.321/0.543/0.759/0.178 ms
+Disallowed peer destination dropped
+Connecting to host 198.51.100.2, port 5201
+[  4] local 10.73.0.2 port 36764 connected to 198.51.100.2 port 5201
+[ ID] Interval           Transfer     Bitrate         Total Datagrams
+[  4]   0.00-1.00   sec  1.19 MBytes  10.0 Mbits/sec  1138  
+[  4]   1.00-2.00   sec  1.19 MBytes  9.99 Mbits/sec  1136  
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate         Jitter    Lost/Total Datagrams
+[  4]   0.00-2.00   sec  2.39 MBytes  10.0 Mbits/sec  0.000 ms  0/2274 (0%)  sender
+[  4]   0.00-2.00   sec  2.39 MBytes  10.0 Mbits/sec  0.047 ms  0/2274 (0%)  receiver
+
+iperf Done.
+Both clients recovered after server restart
+PING 10.73.0.1 (10.73.0.1) 56(84) bytes of data.
+
+--- 10.73.0.1 ping statistics ---
+30 packets transmitted, 30 received, 0% packet loss, time 1470ms
+rtt min/avg/max/mdev = 21.105/25.291/29.260/2.288 ms
+2026/12/24 20:49:49.622209 connected HTTP/2.0 TLS 1.3 TLS_AES_128_GCM_SHA256 congestion=system
+2026/12/24 20:49:53.080706 disconnected: EOF, retry in 369.514578ms
+2026/12/24 20:49:53.450898 disconnected: dial tcp 192.0.2.1:443: connect: connection refused, retry in 538.96342ms
+2026/12/24 20:49:53.992307 connected HTTP/2.0 TLS 1.3 TLS_AES_128_GCM_SHA256 congestion=system
+2026/12/24 20:49:55.694122 tx_packets=2330 rx_packets=55 denied=3 queue_or_offline_drops=1 tx_records=2325
+2026/12/24 20:49:49.622581 connected HTTP/2.0 TLS 1.3 TLS_AES_128_GCM_SHA256 congestion=system
+2026/12/24 20:49:53.080857 disconnected: EOF, retry in 261.853238ms
+2026/12/24 20:49:53.343728 disconnected: dial tcp 192.0.2.1:443: connect: connection refused, retry in 729.759639ms
+2026/12/24 20:49:54.075731 connected HTTP/2.0 TLS 1.3 TLS_AES_128_GCM_SHA256 congestion=system
+2026/12/24 20:49:55.693807 disconnected: EOF, retry in 1.248986523s
+2026/12/24 20:49:55.695194 tx_packets=8 rx_packets=8 denied=2 queue_or_offline_drops=0 tx_records=8
+2026/12/24 20:49:49.467807 listening on [::]:443, congestion=system
+2026/12/24 20:49:49.622125 authenticated HTTP/2 session opened
+2026/12/24 20:49:49.622393 authenticated HTTP/2 session opened
+2026/12/24 20:49:53.080525 session closed: body closed by handler
+2026/12/24 20:49:53.080624 session closed: body closed by handler
+2026/12/24 20:49:53.080719 tx_packets=31 rx_packets=2306 denied=1 queue_or_offline_drops=0 tx_records=27
+2026/12/24 20:49:53.588182 listening on [::]:443, congestion=system
+2026/12/24 20:49:53.992128 authenticated HTTP/2 session opened
+2026/12/24 20:49:54.075672 authenticated HTTP/2 session opened
+2026/12/24 20:49:55.693495 session closed: body closed by handler
+2026/12/24 20:49:55.693655 session closed: body closed by handler
+2026/12/24 20:49:55.693730 tx_packets=32 rx_packets=32 denied=0 queue_or_offline_drops=0 tx_records=32
+-----------------------------------------------------------
+Server listening on 5201 (test #1)
+-----------------------------------------------------------
+Accepted connection from 10.73.0.2, port 50658
+[  5] local 198.51.100.2 port 5201 connected to 10.73.0.2 port 36764
+[ ID] Interval           Transfer     Bitrate         Jitter    Lost/Total Datagrams
+[  5]   0.00-1.00   sec  1.19 MBytes  10.0 Mbits/sec  0.068 ms  0/1137 (0%)  
+[  5]   1.00-2.00   sec  1.19 MBytes  10.0 Mbits/sec  0.047 ms  0/1137 (0%)  
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate         Jitter    Lost/Total Datagrams
+[  5]   0.00-2.00   sec  2.39 MBytes  10.0 Mbits/sec  0.047 ms  0/2274 (0%)  receiver
+INTEGRATION PASS

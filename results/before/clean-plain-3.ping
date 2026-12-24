@@ -1,0 +1,25 @@
+PING 10.73.0.1 (10.73.0.1) 56(84) bytes of data.
+64 bytes from 10.73.0.1: icmp_seq=1 ttl=64 time=0.801 ms
+64 bytes from 10.73.0.1: icmp_seq=2 ttl=64 time=0.909 ms
+64 bytes from 10.73.0.1: icmp_seq=3 ttl=64 time=0.668 ms
+64 bytes from 10.73.0.1: icmp_seq=4 ttl=64 time=0.693 ms
+64 bytes from 10.73.0.1: icmp_seq=5 ttl=64 time=0.746 ms
+64 bytes from 10.73.0.1: icmp_seq=6 ttl=64 time=0.637 ms
+64 bytes from 10.73.0.1: icmp_seq=7 ttl=64 time=0.566 ms
+64 bytes from 10.73.0.1: icmp_seq=8 ttl=64 time=0.601 ms
+64 bytes from 10.73.0.1: icmp_seq=9 ttl=64 time=0.748 ms
+64 bytes from 10.73.0.1: icmp_seq=10 ttl=64 time=0.604 ms
+64 bytes from 10.73.0.1: icmp_seq=11 ttl=64 time=0.825 ms
+64 bytes from 10.73.0.1: icmp_seq=12 ttl=64 time=0.714 ms
+64 bytes from 10.73.0.1: icmp_seq=13 ttl=64 time=0.762 ms
+64 bytes from 10.73.0.1: icmp_seq=14 ttl=64 time=0.548 ms
+64 bytes from 10.73.0.1: icmp_seq=15 ttl=64 time=0.783 ms
+64 bytes from 10.73.0.1: icmp_seq=16 ttl=64 time=0.607 ms
+64 bytes from 10.73.0.1: icmp_seq=17 ttl=64 time=0.697 ms
+64 bytes from 10.73.0.1: icmp_seq=18 ttl=64 time=0.520 ms
+64 bytes from 10.73.0.1: icmp_seq=19 ttl=64 time=0.601 ms
+64 bytes from 10.73.0.1: icmp_seq=20 ttl=64 time=0.653 ms
+
+--- 10.73.0.1 ping statistics ---
+20 packets transmitted, 20 received, 0% packet loss, time 679ms
+rtt min/avg/max/mdev = 0.520/0.684/0.909/0.099 ms

@@ -1,0 +1,36 @@
+2026/12/24 20:11:37.956580 listening on [::]:443
+2026/12/24 20:11:38.108286 authenticated HTTP/2 session opened
+2026/12/24 20:11:45.633727 session closed: body closed by handler
+2026/12/24 20:11:45.633936 tx_packets=163614 rx_packets=208265 denied=2 queue_or_offline_drops=2105 tx_records=163614
+2026/12/24 20:11:45.645962 listening on [::]:443
+2026/12/24 20:11:45.798656 authenticated HTTP/2 session opened
+2026/12/24 20:11:53.280739 session closed: body closed by handler
+2026/12/24 20:11:53.280997 tx_packets=388993 rx_packets=463929 denied=1 queue_or_offline_drops=324 tx_records=55596
+2026/12/24 20:11:53.293084 listening on [::]:443
+2026/12/24 20:11:53.446827 authenticated HTTP/2 session opened
+2026/12/24 20:12:00.923019 session closed: body closed by handler
+2026/12/24 20:12:00.924755 tx_packets=335354 rx_packets=561266 denied=0 queue_or_offline_drops=82 tx_records=53250
+2026/12/24 20:12:00.941379 listening on [::]:443
+2026/12/24 20:12:01.095180 authenticated HTTP/2 session opened
+2026/12/24 20:12:08.580324 session closed: body closed by handler
+2026/12/24 20:12:08.580638 tx_packets=563177 rx_packets=580123 denied=1 queue_or_offline_drops=180 tx_records=76191
+2026/12/24 20:12:08.594957 listening on [::]:443
+2026/12/24 20:12:08.747920 authenticated HTTP/2 session opened
+2026/12/24 20:12:16.235356 session closed: body closed by handler
+2026/12/24 20:12:16.235862 tx_packets=581329 rx_packets=536024 denied=0 queue_or_offline_drops=238 tx_records=76829
+2026/12/24 20:12:16.246881 listening on [::]:443
+2026/12/24 20:12:16.401259 authenticated HTTP/2 session opened
+2026/12/24 20:12:23.882024 session closed: body closed by handler
+2026/12/24 20:12:23.882424 tx_packets=177277 rx_packets=225751 denied=0 queue_or_offline_drops=1332 tx_records=177277
+2026/12/24 20:12:23.892394 listening on [::]:443
+2026/12/24 20:12:24.046133 authenticated HTTP/2 session opened
+2026/12/24 20:12:31.576294 session closed: body closed by handler
+2026/12/24 20:12:31.578257 tx_packets=70720 rx_packets=113950 denied=0 queue_or_offline_drops=4271 tx_records=70720
+2026/12/24 20:12:31.601448 listening on [::]:443
+2026/12/24 20:12:31.754201 authenticated HTTP/2 session opened
+2026/12/24 20:12:39.286705 session closed: body closed by handler
+2026/12/24 20:12:39.287343 tx_packets=262768 rx_packets=252484 denied=1 queue_or_offline_drops=152 tx_records=34518
+2026/12/24 20:12:39.313564 listening on [::]:443
+2026/12/24 20:12:39.468545 authenticated HTTP/2 session opened
+2026/12/24 20:12:46.976451 session closed: body closed by handler
+2026/12/24 20:12:46.978515 tx_packets=254314 rx_packets=292622 denied=0 queue_or_offline_drops=59 tx_records=35238

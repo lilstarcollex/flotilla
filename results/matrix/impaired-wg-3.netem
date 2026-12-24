@@ -1,0 +1,6 @@
+qdisc netem 8028: root refcnt 17 limit 256 delay 12ms  3ms loss 0.5% rate 100Mbit seed 1003
+ Sent 6820062 bytes 7377 pkt (dropped 38, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc netem 8029: root refcnt 17 limit 256 delay 12ms  3ms loss 0.5% rate 100Mbit seed 2003
+ Sent 20009188 bytes 17496 pkt (dropped 99, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0

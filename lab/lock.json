@@ -1,0 +1,110 @@
+{
+  "go.tar.gz": {
+    "url": "https://dl.google.com/go/go1.27.5.linux-amd64.tar.gz",
+    "sha256": "174b28eaedab04ef98bf14ee72d24122d14f66fcde618c76028b61d9f88fff91"
+  },
+  "alpine.tar.gz": {
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86_64/alpine-minirootfs-3.25.1-x86_64.tar.gz",
+    "sha256": "b1382140c8e6c1b83d2aa7a1e2f1ea96d049110e9e75f79ea64af63ec0fa5a53"
+  },
+  "apk/binutils-2.45.1-r1.apk": {
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/binutils-2.45.1-r1.apk",
+    "sha256": "b654eb77cca70812ea7c4fe1797f6b3bbf1dbfa94f5496144afa1cd373b15f13"
+  },
+  "apk/ethtool-7.2-r0.apk": {
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/ethtool-7.2-r0.apk",
+    "sha256": "8ece4392b9b5e76156a2adf671a3123ea0079d29f197628aa91273dd65c523f2"
+  },
+  "apk/gcc-15.2.0-r9.apk": {
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/gcc-15.2.0-r9.apk",
+    "sha256": "5ddc7e643557f363e2b033108e81ba93b32ec82fc2887cae7394e456723a5f84"
+  },
+  "apk/gmp-6.3.0-r4.apk": {
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/gmp-6.3.0-r4.apk",
+    "sha256": "2f453d0d7f508170a311cd49bf23024eb36079c2626919fd0d251918d64cde98"
+  },
+  "apk/iperf3-3.22.2-r0.apk": {
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/iperf3-3.22.2-r0.apk",
+    "sha256": "af00554032f954168a6b721d2d40748f56dcd1f5a43046e253c275b8ff525103"
+  },
+  "apk/iproute2-minimal-7.3.0-r0.apk": {
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/iproute2-minimal-7.3.0-r0.apk",
+    "sha256": "d6d3f4dfd84c1ca646454561d2bf45a08bb51203c5073cee780d931ab1fb7d0f"
+  },
+  "apk/iproute2-tc-7.3.0-r0.apk": {
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/iproute2-tc-7.3.0-r0.apk",
+    "sha256": "5fae78423c18a29f455d93ce4fdf7f5f4c1a47657bb5ec2db541c9c1181bec73"
+  },
+  "apk/iputils-ping-20250605-r2.apk": {
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/iputils-ping-20250605-r2.apk",
+    "sha256": "1afbea82315af43c5bb06e4a0b8d06f30b67199bde693a59cecd3d628b028f9a"
+  },
+  "apk/isl26-0.26-r2.apk": {
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/isl26-0.26-r2.apk",
+    "sha256": "782cbf6fb40a40b3a7bdc6d72ed3f9217d61f72aec4caedf8646331b0f0535d2"
+  },
+  "apk/jansson-2.15.1-r0.apk": {
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/jansson-2.15.1-r0.apk",
+    "sha256": "510b7e602c913e4a1a1957b764b1191003d49132cad82adf4e3980dd277d9376"
+  },
+  "apk/libatomic-15.2.0-r9.apk": {
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libatomic-15.2.0-r9.apk",
+    "sha256": "c6fb201728605a2a3b3a336801d317b6d319bc1c7c322b2341fb25ed90423746"
+  },
+  "apk/libcap2-2.78-r1.apk": {
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libcap2-2.78-r1.apk",
+    "sha256": "8631839ce731173f4071578c685abfe175d71045a2aa48b359905b5f08e63192"
+  },
+  "apk/libelf-0.195-r0.apk": {
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libelf-0.195-r0.apk",
+    "sha256": "3a4d6cc35d04d7bc671c0d95aff95d128849a2928fd437eff0d149a1ecaafe66"
+  },
+  "apk/libgcc-15.2.0-r9.apk": {
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libgcc-15.2.0-r9.apk",
+    "sha256": "fa47fc50c5b1e8d99a4419203b64042d8c022e2d51d53c3770e3931a0ee68c16"
+  },
+  "apk/libgcc-static-15.2.0-r9.apk": {
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libgcc-static-15.2.0-r9.apk",
+    "sha256": "a1afacfc4b1c678f14a1597aa5dc9a68a934ccbcacfb2ec7789a5dffd8f29eae"
+  },
+  "apk/libgomp-15.2.0-r9.apk": {
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libgomp-15.2.0-r9.apk",
+    "sha256": "4a97a9ebf8d0f54cbfd7cd135367f4bd45f10350b52a8df0239864565177cab1"
+  },
+  "apk/libmnl-1.0.5-r2.apk": {
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libmnl-1.0.5-r2.apk",
+    "sha256": "75437d7d5a421b754655691bc63825fbe963d65e872cc83793d136737b516988"
+  },
+  "apk/libstdc++-15.2.0-r9.apk": {
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libstdc++-15.2.0-r9.apk",
+    "sha256": "f4929ec367086be137ccf13149faae1675e3a6d5affaa9ed3bb21d8202c3f37f"
+  },
+  "apk/libxtables-1.8.13-r0.apk": {
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libxtables-1.8.13-r0.apk",
+    "sha256": "428f8c473b9318ca26de2c659129bc637051c6ecd0ea44018558ac8917cb906c"
+  },
+  "apk/mpc1-1.3.1-r1.apk": {
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/mpc1-1.3.1-r1.apk",
+    "sha256": "9ed0cea03ed6ffbda84f5a34d53652cd75e2f24af3afb3c398a3d89e93ba4f51"
+  },
+  "apk/mpfr4-4.2.2-r0.apk": {
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/mpfr4-4.2.2-r0.apk",
+    "sha256": "63c36cd475bad2a18d1fc17b96156e31058e3af9f3f66804772847e22ff71bca"
+  },
+  "apk/musl-1.2.6-r7.apk": {
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/musl-1.2.6-r7.apk",
+    "sha256": "0edad905e671af26699520066eef10cb49d07345fe4d9752c16aa1219f9cd664"
+  },
+  "apk/musl-dev-1.2.6-r7.apk": {
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/musl-dev-1.2.6-r7.apk",
+    "sha256": "4919412b97031273abfb67a863b51a93b3cdbd7e76e8740d73a9409660c4843d"
+  },
+  "apk/wireguard-tools-wg-1.0.20260223-r1.apk": {
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/wireguard-tools-wg-1.0.20260223-r1.apk",
+    "sha256": "1edc0fae8d3f6a2b27a49894f31a2439807f83a27d8143f380510baee268d93a"
+  },
+  "apk/zstd-libs-1.6.0-r1.apk": {
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/zstd-libs-1.6.0-r1.apk",
+    "sha256": "caf4a298cda1f30b9c538dc51cd6871993f4595d2e05c95d611dab305a713b7b"
+  }
+}

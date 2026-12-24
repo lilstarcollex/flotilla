@@ -1,0 +1,6 @@
+qdisc netem 800c: root refcnt 17 limit 256 delay 12ms  3ms loss 0.5% rate 100Mbit seed 1001
+ Sent 5263842 bytes 5777 pkt (dropped 24, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc netem 800d: root refcnt 17 limit 256 delay 12ms  3ms loss 0.5% rate 100Mbit seed 2001
+ Sent 18985195 bytes 16684 pkt (dropped 80, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0

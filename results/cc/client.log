@@ -1,0 +1,36 @@
+2026/12/24 20:49:56.472308 connected HTTP/2.0 TLS 1.3 TLS_AES_128_GCM_SHA256 congestion=system
+2026/12/24 20:50:14.567624 tx_packets=1019622 rx_packets=847175 denied=3 queue_or_offline_drops=769 tx_records=148325
+2026/12/24 20:50:14.747207 connected HTTP/2.0 TLS 1.3 TLS_AES_128_GCM_SHA256 congestion=bbr
+2026/12/24 20:50:32.863677 tx_packets=687707 rx_packets=562591 denied=1 queue_or_offline_drops=600 tx_records=101402
+2026/12/24 20:50:33.037725 connected HTTP/2.0 TLS 1.3 TLS_AES_128_GCM_SHA256 congestion=system
+2026/12/24 20:50:51.766276 tx_packets=57697 rx_packets=49559 denied=0 queue_or_offline_drops=52 tx_records=21656
+2026/12/24 20:50:51.933535 connected HTTP/2.0 TLS 1.3 TLS_AES_128_GCM_SHA256 congestion=bbr
+2026/12/24 20:51:12.184224 tx_packets=23785 rx_packets=39991 denied=1 queue_or_offline_drops=0 tx_records=17149
+2026/12/24 20:51:12.349943 connected HTTP/2.0 TLS 1.3 TLS_AES_128_GCM_SHA256 congestion=system
+2026/12/24 20:51:32.624742 tx_packets=9403 rx_packets=4357 denied=0 queue_or_offline_drops=5994 tx_records=1913
+2026/12/24 20:51:32.791810 connected HTTP/2.0 TLS 1.3 TLS_AES_128_GCM_SHA256 congestion=bbr
+2026/12/24 20:51:52.388764 tx_packets=23178 rx_packets=24100 denied=0 queue_or_offline_drops=0 tx_records=14021
+2026/12/24 20:51:52.556881 connected HTTP/2.0 TLS 1.3 TLS_AES_128_GCM_SHA256 congestion=bbr
+2026/12/24 20:52:10.638115 tx_packets=1043209 rx_packets=1006846 denied=1 queue_or_offline_drops=523 tx_records=158139
+2026/12/24 20:52:10.809137 connected HTTP/2.0 TLS 1.3 TLS_AES_128_GCM_SHA256 congestion=system
+2026/12/24 20:52:28.898299 tx_packets=898978 rx_packets=679477 denied=0 queue_or_offline_drops=292 tx_records=126717
+2026/12/24 20:52:29.065766 connected HTTP/2.0 TLS 1.3 TLS_AES_128_GCM_SHA256 congestion=bbr
+2026/12/24 20:52:49.274827 tx_packets=23553 rx_packets=39809 denied=0 queue_or_offline_drops=0 tx_records=16890
+2026/12/24 20:52:49.455020 connected HTTP/2.0 TLS 1.3 TLS_AES_128_GCM_SHA256 congestion=system
+2026/12/24 20:53:08.161576 tx_packets=58286 rx_packets=49713 denied=0 queue_or_offline_drops=48 tx_records=21950
+2026/12/24 20:53:08.332363 connected HTTP/2.0 TLS 1.3 TLS_AES_128_GCM_SHA256 congestion=bbr
+2026/12/24 20:53:28.398970 tx_packets=22818 rx_packets=29703 denied=0 queue_or_offline_drops=0 tx_records=14013
+2026/12/24 20:53:28.565909 connected HTTP/2.0 TLS 1.3 TLS_AES_128_GCM_SHA256 congestion=system
+2026/12/24 20:53:49.541145 tx_packets=7327 rx_packets=3935 denied=0 queue_or_offline_drops=7309 tx_records=1463
+2026/12/24 20:53:49.707280 connected HTTP/2.0 TLS 1.3 TLS_AES_128_GCM_SHA256 congestion=system
+2026/12/24 20:54:07.811363 tx_packets=1013355 rx_packets=969157 denied=1 queue_or_offline_drops=486 tx_records=153081
+2026/12/24 20:54:07.982687 connected HTTP/2.0 TLS 1.3 TLS_AES_128_GCM_SHA256 congestion=bbr
+2026/12/24 20:54:26.088240 tx_packets=913834 rx_packets=750784 denied=0 queue_or_offline_drops=428 tx_records=132913
+2026/12/24 20:54:26.265258 connected HTTP/2.0 TLS 1.3 TLS_AES_128_GCM_SHA256 congestion=system
+2026/12/24 20:54:44.948468 tx_packets=53993 rx_packets=47960 denied=0 queue_or_offline_drops=50 tx_records=21344
+2026/12/24 20:54:45.120485 connected HTTP/2.0 TLS 1.3 TLS_AES_128_GCM_SHA256 congestion=bbr
+2026/12/24 20:55:05.367318 tx_packets=23608 rx_packets=40461 denied=0 queue_or_offline_drops=0 tx_records=17027
+2026/12/24 20:55:05.538725 connected HTTP/2.0 TLS 1.3 TLS_AES_128_GCM_SHA256 congestion=system
+2026/12/24 20:55:25.618977 tx_packets=6992 rx_packets=3701 denied=0 queue_or_offline_drops=7748 tx_records=1448
+2026/12/24 20:55:25.786269 connected HTTP/2.0 TLS 1.3 TLS_AES_128_GCM_SHA256 congestion=bbr
+2026/12/24 20:55:45.592428 tx_packets=21592 rx_packets=24636 denied=0 queue_or_offline_drops=0 tx_records=13760

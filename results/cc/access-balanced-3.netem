@@ -1,0 +1,6 @@
+qdisc netem 803e: root refcnt 17 limit 256 delay 12ms rate 100Mbit seed 8117079520621467397
+ Sent 60789271 bytes 79980 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc netem 803f: root refcnt 17 limit 256 delay 12ms rate 100Mbit seed 13393717687785218088
+ Sent 65951992 bytes 76529 pkt (dropped 27, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0

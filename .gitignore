@@ -1,0 +1,22 @@
+# Локальные сборки и стенд
+/.lab/
+/dist/
+/flotilla
+/flotilla.exe
+*.test
+*.prof
+__pycache__/
+*.pyc
+
+# Локальные профили и секреты
+/secrets/
+/fleet/
+/profile/
+/config.json
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx

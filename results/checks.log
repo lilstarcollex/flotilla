@@ -1,0 +1,82 @@
+Offline checks
+go version go1.27.5 linux/amd64
+=== RUN   TestFraming
+--- PASS: TestFraming (0.02s)
+=== RUN   TestSpecificationVectors
+--- PASS: TestSpecificationVectors (0.00s)
+=== RUN   TestRecordBounds
+--- PASS: TestRecordBounds (0.00s)
+=== RUN   TestIPPolicy
+--- PASS: TestIPPolicy (0.00s)
+=== RUN   TestQueueLifeCycle
+--- PASS: TestQueueLifeCycle (0.00s)
+=== RUN   TestConfig
+--- PASS: TestConfig (0.01s)
+=== RUN   TestHTTPS
+2026/12/24 20:49:41 http: TLS handshake error from 127.0.0.1:36780: remote error: tls: bad certificate
+--- PASS: TestHTTPS (0.08s)
+=== RUN   TestDuplexAndCancellation
+2026/12/24 20:49:41 authenticated HTTP/2 session opened
+2026/12/24 20:49:41 connected HTTP/2.0 TLS 1.3 TLS_AES_128_GCM_SHA256 congestion=system
+    transport_test.go:202: 2495 bytes observed below TLS, no plaintext marker or path
+2026/12/24 20:49:41 session closed: body closed by handler
+--- PASS: TestDuplexAndCancellation (0.02s)
+=== RUN   TestFraming
+--- PASS: TestFraming (0.02s)
+=== RUN   TestSpecificationVectors
+--- PASS: TestSpecificationVectors (0.00s)
+=== RUN   TestRecordBounds
+--- PASS: TestRecordBounds (0.00s)
+=== RUN   TestIPPolicy
+--- PASS: TestIPPolicy (0.00s)
+=== RUN   TestQueueLifeCycle
+--- PASS: TestQueueLifeCycle (0.00s)
+=== RUN   TestConfig
+--- PASS: TestConfig (0.01s)
+=== RUN   TestHTTPS
+2026/12/24 20:49:41 http: TLS handshake error from 127.0.0.1:60948: remote error: tls: bad certificate
+--- PASS: TestHTTPS (0.06s)
+=== RUN   TestDuplexAndCancellation
+2026/12/24 20:49:41 authenticated HTTP/2 session opened
+2026/12/24 20:49:41 connected HTTP/2.0 TLS 1.3 TLS_AES_128_GCM_SHA256 congestion=system
+    transport_test.go:202: 2466 bytes observed below TLS, no plaintext marker or path
+2026/12/24 20:49:41 session closed: body closed by handler
+--- PASS: TestDuplexAndCancellation (0.02s)
+=== RUN   TestFraming
+--- PASS: TestFraming (0.02s)
+=== RUN   TestSpecificationVectors
+--- PASS: TestSpecificationVectors (0.00s)
+=== RUN   TestRecordBounds
+--- PASS: TestRecordBounds (0.00s)
+=== RUN   TestIPPolicy
+--- PASS: TestIPPolicy (0.00s)
+=== RUN   TestQueueLifeCycle
+--- PASS: TestQueueLifeCycle (0.00s)
+=== RUN   TestConfig
+--- PASS: TestConfig (0.01s)
+=== RUN   TestHTTPS
+2026/12/24 20:49:41 http: TLS handshake error from 127.0.0.1:48776: remote error: tls: bad certificate
+--- PASS: TestHTTPS (0.06s)
+=== RUN   TestDuplexAndCancellation
+2026/12/24 20:49:41 authenticated HTTP/2 session opened
+2026/12/24 20:49:41 connected HTTP/2.0 TLS 1.3 TLS_AES_128_GCM_SHA256 congestion=system
+    transport_test.go:202: 2495 bytes observed below TLS, no plaintext marker or path
+2026/12/24 20:49:41 session closed: body closed by handler
+--- PASS: TestDuplexAndCancellation (0.02s)
+PASS
+ok  	flotilla/cmd/flotilla	1.354s
+2026/12/24 20:49:45 http: TLS handshake error from 127.0.0.1:44018: remote error: tls: bad certificate
+2026/12/24 20:49:45 authenticated HTTP/2 session opened
+2026/12/24 20:49:45 connected HTTP/2.0 TLS 1.3 TLS_AES_128_GCM_SHA256 congestion=system
+2026/12/24 20:49:45 session closed: body closed by handler
+goos: linux
+goarch: amd64
+pkg: flotilla/cmd/flotilla
+cpu: 12th Gen Intel(R) Core(TM) i5-1240P
+BenchmarkEncode-4   	 7236667	       153.8 ns/op	89739.17 MB/s	       0 B/op	       0 allocs/op
+BenchmarkDecode-4   	 2362537	       520.5 ns/op	26512.05 MB/s	       0 B/op	       0 allocs/op
+PASS
+coverage: 67.0% of statements
+ok  	flotilla/cmd/flotilla	2.378s
+9153ee64448ee6399cfcc2112a8620f9e5bdded37c7e2915380ac36e1b34d361  /bin/flotilla
+CHECKS PASS
